@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"BALC","x":1137,"y":473,"rows":5},"2":{"abc":true,"name":"GRANDTIER","x":821,"y":473,"rows":14},"3":{"abc":true,"name":"ORCHESTRA","x":374,"y":477,"rows":13}},"method":"colour+labels","src_w":2560,"built":1796375353,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[3,3],"wrong":[]},"labels":true}

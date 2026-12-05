@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"BALCONY","x":638,"y":285,"rows":18},"2":{"abc":true,"name":"FLOOR","x":626,"y":619,"rows":35}},"method":"colour+labels","src_w":2560,"built":1796298592,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[2,2],"wrong":[]},"labels":true}

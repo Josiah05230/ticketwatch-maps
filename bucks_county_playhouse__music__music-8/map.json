@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"CENTER","x":622,"y":474,"rows":24},"2":{"abc":true,"name":"LEFT","x":702,"y":767,"rows":23},"3":{"abc":true,"name":"RIGHT","x":694,"y":178,"rows":23}},"method":"colour+labels","src_w":2560,"built":1796320815,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[3,3],"wrong":[]},"labels":true}

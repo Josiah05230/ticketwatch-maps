@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"GENERALADMISSION","x":382,"y":469,"rows":0},"2":{"abc":true,"name":"RESERVED","x":673,"y":479,"rows":13}},"method":"colour+grey+labels","src_w":2560,"built":1796366265,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[1,1],"wrong":[]},"labels":true}

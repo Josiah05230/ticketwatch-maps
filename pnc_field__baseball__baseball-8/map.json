@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"LAWN","x":638,"y":333,"rows":0},"2":{"abc":false,"name":"BLEACHERS","x":984,"y":363,"rows":0},"3":{"abc":false,"name":"22","x":379,"y":546,"rows":0}},"method":"colour+grey+labels","src_w":2560,"built":1796343808,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[4,5],"wrong":["22 on nothing"]},"labels":true}

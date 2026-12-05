@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"104","x":629,"y":317,"rows":16},"2":{"abc":false,"name":"SRO","x":1041,"y":631,"rows":0},"3":{"abc":true,"name":"105","x":903,"y":188,"rows":0}},"method":"colour+grey","src_w":2560,"built":1796288314,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":["105"],"labels":[0,0],"wrong":[]},"labels":true}

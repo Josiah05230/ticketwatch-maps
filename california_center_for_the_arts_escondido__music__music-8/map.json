@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"MEZZ","x":927,"y":511,"rows":5},"2":{"abc":false,"name":"BALC1","x":1070,"y":476,"rows":0},"3":{"abc":false,"name":"BALC2","x":1192,"y":476,"rows":0}},"method":"grey+labels","src_w":2560,"built":1796319871,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[1,1],"tiny":[],"labels":[3,3],"wrong":[]},"labels":true}
