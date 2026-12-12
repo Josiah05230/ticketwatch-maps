@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"BALCC","x":953,"y":397,"rows":1},"2":{"abc":true,"name":"BALCR","x":667,"y":207,"rows":2},"3":{"abc":true,"name":"FLRL","x":487,"y":556,"rows":8}},"method":"colour+labels","src_w":2560,"built":1797033387,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[3,3],"wrong":[]},"labels":true}

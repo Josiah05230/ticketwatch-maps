@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"ORCHL","x":776,"y":655,"rows":16},"2":{"abc":true,"name":"ORCHC","x":571,"y":464,"rows":0},"3":{"abc":true,"name":"BALCONY","x":1041,"y":458,"rows":0}},"method":"colour+labels","src_w":2560,"built":1797083931,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[2,2],"wrong":[]},"labels":true}

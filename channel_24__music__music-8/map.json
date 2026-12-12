@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"BALCCENTER","x":1048,"y":505,"rows":8},"2":{"abc":false,"name":"GA","x":539,"y":547,"rows":0}},"method":"grey+labels","src_w":2560,"built":1796620262,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[4,5],"wrong":["BALCCENTER on nothing"]},"labels":true}

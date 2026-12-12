@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"FLRC","x":467,"y":466,"rows":24},"2":{"abc":true,"name":"FLRL","x":528,"y":737,"rows":22},"3":{"abc":true,"name":"FLRR","x":532,"y":197,"rows":24}},"method":"colour+labels","src_w":2560,"built":1796653297,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[3,3],"wrong":[]},"labels":true}
