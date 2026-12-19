@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"PIT","x":627,"y":471,"rows":0},"2":{"abc":false,"name":"GENERALADMISSION","x":275,"y":279,"rows":0}},"method":"colour+labels","src_w":2560,"built":1796657073,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":["GENERALADMISSION"],"labels":[1,1],"wrong":[]},"labels":true}
