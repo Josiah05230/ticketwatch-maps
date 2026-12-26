@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"GA","x":331,"y":262,"rows":0},"2":{"abc":false,"name":"SRO","x":280,"y":353,"rows":0},"3":{"abc":false,"name":"GRASSLAND","x":1069,"y":546,"rows":0}},"method":"grey+colour+labels","src_w":2560,"built":1797210471,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":[],"labels":[1,1],"wrong":[]},"labels":true}
