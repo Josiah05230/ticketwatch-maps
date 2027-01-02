@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":true,"name":"ORCH100","x":602,"y":328,"rows":4},"2":{"abc":true,"name":"ORCH300","x":632,"y":626,"rows":14}},"method":"colour+labels","src_w":2560,"built":1798816567,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[2,2],"wrong":[]},"labels":true}

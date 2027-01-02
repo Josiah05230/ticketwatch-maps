@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"GA_PIT","x":626,"y":398,"rows":0},"2":{"abc":false,"name":"E","x":746,"y":750,"rows":0},"3":{"abc":false,"name":"22","x":798,"y":788,"rows":0}},"method":"colour+labels","src_w":2560,"built":1798030638,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[2,2],"tiny":[],"labels":[4,5],"wrong":["22 on nothing"]},"labels":true}

@@ -1,0 +1,1 @@
+{"regions":{"1":{"abc":false,"name":"PIT","x":650,"y":473,"rows":0},"2":{"abc":false,"name":"BGA","x":901,"y":465,"rows":0},"3":{"abc":false,"name":"LGA","x":837,"y":475,"rows":0}},"method":"colour+labels","src_w":2560,"built":1796656680,"w":1260,"h":953,"missing":0,"builder":8,"check":{"listed":[3,3],"tiny":["BGA","LGA"],"labels":[1,1],"wrong":[]},"labels":true}
